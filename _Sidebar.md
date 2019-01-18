@@ -1,4 +1,11 @@
 ## Introduction
 * What is SimpleJSON
 * FAQ
-## T
+## Main entities
+* [JsonFile](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonFile)
+* [JsonReader](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonReader)
+* [JsonWriter](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonWriter)
+* [JsonURLReader](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonURLReader)
+## Configurations
+* [DirectConfiguration](https://github.com/ReflxctionDev/SimpleJSON/wiki/DirectConfiguration)
+* [SelectableConfiguration & SelectionHolders](https://github.com/ReflxctionDev/SimpleJSON/wiki/SelectableConfiguration)
