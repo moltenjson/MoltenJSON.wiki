@@ -1,6 +1,5 @@
 ## Introduction
-* What is SimpleJSON
-* FAQ
+* [Setting up](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up)
 ## Main entities
 * [JsonFile](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonFile)
 * [JsonReader](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonReader)
