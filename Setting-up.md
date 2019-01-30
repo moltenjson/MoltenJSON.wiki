@@ -34,8 +34,8 @@ SimpleJSON hasn't been (yet) deployed to Maven central, so as for now you can us
 ...and to your dependencies:
 ```xml
 <dependency>
-	 <groupId>com.github.ReflxctionDev</groupId>
-	 <artifactId>SimpleJSON</artifactId>
+	    <groupId>com.github.ReflxctionDev</groupId>
+	    <artifactId>SimpleJSON</artifactId>
 	    <version>VERSION</version>
 </dependency>
 ```
