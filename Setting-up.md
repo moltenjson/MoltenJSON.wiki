@@ -48,7 +48,7 @@ Gradle is a build system released by **Groovy**. It's feature-rich and very huma
 
 Simply add the following lines to your **build.gradle**:
 
-```groovy
+```gradle
 repositories {
     maven { url 'https://jitpack.io' }
 }
