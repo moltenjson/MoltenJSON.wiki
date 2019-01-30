@@ -4,7 +4,7 @@
 * [Using Maven](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#using-maven)
 * [Using Gradle](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#using-gradle)
 
-####
+---
 
 SimpleJSON, as a library, **does** need to be added in production in order to be usable. Depending on your build-system (Ant, Gradle, Maven, None, etc.), this process will vary.
 
