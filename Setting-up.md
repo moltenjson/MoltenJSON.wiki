@@ -55,6 +55,6 @@ repositories {
 ```
 
 ...and to your dependencies:
-```grovy
+```gradle
 compile 'com.github.ReflxctionDev:SimpleJSON:VERSION'
 ```
