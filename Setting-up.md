@@ -1,8 +1,8 @@
 **Content**:
 
-* [Not using any build system]()
-* [Using Maven]()
-* [Using Gradle]()
+* [Not using any build system](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#not-using-any-build-system)
+* [Using Maven](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#using-maven)
+* [Using Gradle](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#using-gradle)
 
 SimpleJSON, as a library, **does** need to be added in production in order to be usable. Depending on your build-system (Ant, Gradle, Maven, None, etc.), this process will vary.
 
@@ -32,8 +32,8 @@ SimpleJSON hasn't been (yet) deployed to Maven central, so as for now you can us
 ...and to your dependencies:
 ```xml
 <dependency>
-	    <groupId>com.github.ReflxctionDev</groupId>
-	    <artifactId>SimpleJSON</artifactId>
+	 <groupId>com.github.ReflxctionDev</groupId>
+	 <artifactId>SimpleJSON</artifactId>
 	    <version>VERSION</version>
 </dependency>
 ```
