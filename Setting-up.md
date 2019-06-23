@@ -1,4 +1,4 @@
-**Content**:
+**Page Index**:
 
 * [Not using any build system](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#not-using-any-build-system)
 * [Using Maven](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up#using-maven)
