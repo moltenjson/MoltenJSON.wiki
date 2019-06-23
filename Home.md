@@ -2,7 +2,7 @@ Welcome to the SimpleJSON wiki!
 
 * This wiki explains what every class is for, and gives examples on every usage for them, as well as mentioning the do's and don'ts for each one.
 
-Index:
+# Index:
 ### Introduction
 * [Setting up](https://github.com/ReflxctionDev/SimpleJSON/wiki/Setting-up)
 ### Main entities
