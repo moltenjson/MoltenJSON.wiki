@@ -13,6 +13,6 @@ Index:
 ### Configurations
 * [DirectConfiguration](https://github.com/ReflxctionDev/SimpleJSON/wiki/DirectConfiguration)
 * [SelectableConfiguration & SelectionHolders](https://github.com/ReflxctionDev/SimpleJSON/wiki/SelectableConfiguration)
- - #### TreeConfiguration:
+ #### TreeConfiguration:
 * [TreeConfiguration & TreeConfigurationBuilder](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeConfiguration)
 * [TreeNamingStrategy](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeNamingStrategy)
