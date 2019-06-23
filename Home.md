@@ -18,5 +18,6 @@ Welcome to the SimpleJSON wiki!
 * [SelectableConfiguration & SelectionHolders](https://github.com/ReflxctionDev/SimpleJSON/wiki/SelectableConfiguration)
 
 #### Tree:
-* [TreeConfiguration & TreeConfigurationBuilder](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeConfiguration)
+* [TreeConfiguration](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeConfiguration)
+* [TreeConfigurationBuilder](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeConfigurationBuilder)
 * [TreeNamingStrategy](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeNamingStrategy)
