@@ -11,8 +11,12 @@ Index:
 * [JsonWriter](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonWriter)
 * [JsonURLReader](https://github.com/ReflxctionDev/SimpleJSON/wiki/JsonURLReader)
 ### Configurations
+#### Direct:
 * [DirectConfiguration](https://github.com/ReflxctionDev/SimpleJSON/wiki/DirectConfiguration)
+
+#### Select:
 * [SelectableConfiguration & SelectionHolders](https://github.com/ReflxctionDev/SimpleJSON/wiki/SelectableConfiguration)
- #### TreeConfiguration:
+
+#### Tree:
 * [TreeConfiguration & TreeConfigurationBuilder](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeConfiguration)
 * [TreeNamingStrategy](https://github.com/ReflxctionDev/SimpleJSON/wiki/TreeNamingStrategy)
